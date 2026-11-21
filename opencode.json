@@ -19,8 +19,7 @@
   "agent": {
     "bibliography-auditor": {
       "mode": "subagent",
-      "model": "deepseek/deepseek-v4-pro",
-      "thinking": { "type": "enabled" },
+      "model": "proxy/warrant-officer",
       "prompt": "{file:../llm-harness-plugins/general-skills/agents/bibliography-auditor.md}",
       "permission": {
         "read": "allow",
@@ -33,8 +32,7 @@
     },
     "citation-fidelity-auditor": {
       "mode": "subagent",
-      "model": "deepseek/deepseek-v4-pro",
-      "thinking": { "type": "enabled" },
+      "model": "proxy/warrant-officer",
       "prompt": "{file:../llm-harness-plugins/general-skills/agents/citation-fidelity-auditor.md}",
       "permission": {
         "read": "allow",
@@ -47,8 +45,7 @@
     },
     "config-auditor": {
       "mode": "subagent",
-      "model": "deepseek/deepseek-v4-pro",
-      "thinking": { "type": "enabled" },
+      "model": "proxy/warrant-officer",
       "prompt": "{file:../llm-harness-plugins/general-skills/agents/config-auditor.md}",
       "permission": {
         "read": "allow",
@@ -61,8 +58,7 @@
     },
     "logic-auditor": {
       "mode": "subagent",
-      "model": "deepseek/deepseek-v4-pro",
-      "thinking": { "type": "enabled" },
+      "model": "proxy/warrant-officer",
       "prompt": "{file:../llm-harness-plugins/general-skills/agents/logic-auditor.md}",
       "permission": {
         "read": "allow",
@@ -75,8 +71,7 @@
     },
     "math-verifier": {
       "mode": "subagent",
-      "model": "deepseek/deepseek-v4-pro",
-      "thinking": { "type": "enabled" },
+      "model": "proxy/warrant-officer",
       "prompt": "{file:../llm-harness-plugins/general-skills/agents/math-verifier.md}",
       "permission": {
         "read": "allow",
@@ -89,8 +84,7 @@
     },
     "redundancy-auditor": {
       "mode": "subagent",
-      "model": "deepseek/deepseek-v4-pro",
-      "thinking": { "type": "enabled" },
+      "model": "proxy/warrant-officer",
       "prompt": "{file:../llm-harness-plugins/general-skills/agents/redundancy-auditor.md}",
       "permission": {
         "read": "allow",
@@ -103,8 +97,7 @@
     },
     "ste-100-auditor": {
       "mode": "subagent",
-      "model": "deepseek/deepseek-v4-pro",
-      "thinking": { "type": "enabled" },
+      "model": "proxy/warrant-officer",
       "prompt": "{file:../llm-harness-plugins/general-skills/agents/ste-100-auditor.md}",
       "permission": {
         "read": "allow",
@@ -117,8 +110,7 @@
     },
     "style-auditor": {
       "mode": "subagent",
-      "model": "deepseek/deepseek-v4-pro",
-      "thinking": { "type": "enabled" },
+      "model": "proxy/warrant-officer",
       "prompt": "{file:../llm-harness-plugins/general-skills/agents/style-auditor.md}",
       "permission": {
         "read": "allow",
@@ -131,8 +123,7 @@
     },
     "style-naturalizer": {
       "mode": "subagent",
-      "model": "deepseek/deepseek-v4-pro",
-      "thinking": { "type": "enabled" },
+      "model": "proxy/warrant-officer",
       "prompt": "{file:../llm-harness-plugins/general-skills/agents/style-naturalizer.md}",
       "permission": {
         "read": "allow",
@@ -145,8 +136,7 @@
     },
     "xref-checker": {
       "mode": "subagent",
-      "model": "deepseek/deepseek-v4-pro",
-      "thinking": { "type": "enabled" },
+      "model": "proxy/warrant-officer",
       "prompt": "{file:../llm-harness-plugins/general-skills/agents/xref-checker.md}",
       "permission": {
         "read": "allow",
