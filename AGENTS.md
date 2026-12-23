@@ -186,7 +186,7 @@ working toolchain path), `local-decide` (dormant until `laya-mcp` runs),
 and the format toolkits (typst/latex/js/c/python/kotlin/graphics).
 
 Model pins: ten general-skills audit agents are pinned to their reviewed
-plugin rank (`proxy/warrant-officer`). A repo-declared agent REPLACES the
+plugin rank (`proxy/08-l-warrant-officer`). A repo-declared agent REPLACES the
 plugin's registration (`registerAgentDirV2` skips already-declared ids), so
 each pin carries the full agent: `prompt` via `{file:...}`, `mode`, and the
 frontmatter's permission block. `proof-soundness-auditor` and
